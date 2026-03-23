@@ -1,0 +1,8 @@
+{
+  "name": "My Fitness Notes",
+  "description": "A comprehensive athlete tracking app with calorie calculation, weight tracking, and AI-powered food recognition via camera.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
